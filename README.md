@@ -7,6 +7,8 @@ An interactive dashboard that brings marketing, sales and customer support data 
 ![Interactive web version, marketing view](docs/screenshots/marketing.png)
 
 > **Timeline:** The original project was built in Amazon QuickSight in September 2026. The interactive web version was added in December 2026, so that the result can be explored without an AWS account.
+>
+> **Background:** One of my projects in a Udacity Nanodegree, funded by a merit scholarship that I earned through the AWS AI Practitioner Challenge in 2026.
 
 ## The problem
 
@@ -53,7 +55,14 @@ I asked Amazon Q five business questions and compared the answers with the dashb
 - Dashboards as PDF: [marketing funnel](docs/original/marketing-funnel.pdf), [sales pipeline](docs/original/sales-pipeline.pdf), [customer health](docs/original/customer-health.pdf)
 - [Executive report](docs/original/executive-report.pdf) for the VP of Revenue
 
-It was my project in the Udacity Nanodegree "Future AWS Agentic AI Business Professional", which I attended with a scholarship from the AWS AI & ML Scholars program.
+It is one of my projects in the Udacity Nanodegree "Future AWS Agentic AI Business Professional". I earned a merit scholarship for this program (AWS AI & ML Scholars) through the AWS AI Practitioner Challenge.
+
+| Date | Step |
+| --- | --- |
+| July 2026 | Merit scholarship awarded after the AWS AI Practitioner Challenge |
+| September 2026 | NovaTech project built in Amazon QuickSight |
+| November 2026 | Nanodegree completed |
+| December 2026 | Interactive web version added |
 
 ## Limits
 
