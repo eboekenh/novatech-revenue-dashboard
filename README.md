@@ -2,6 +2,8 @@
 
 An interactive dashboard that brings marketing, sales and customer support data together for one revenue team.
 
+**Live demo:** [eboekenh.github.io/novatech-revenue-dashboard](https://eboekenh.github.io/novatech-revenue-dashboard/)
+
 ![Interactive web version, marketing view](docs/screenshots/marketing.png)
 
 > **Timeline:** The original project was built in Amazon QuickSight in September 2026. The interactive web version was added in December 2026, so that the result can be explored without an AWS account.
